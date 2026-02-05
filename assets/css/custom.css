@@ -1,0 +1,10 @@
+/* Rétrécir la hauteur du header Ananke */
+.site-header {
+  padding-top: 1.5rem !important;
+  padding-bottom: 1.5rem !important;
+}
+
+/* Couleur du header (bleu-brunante douce) */
+.bg-black {
+  background-color: #5f7280 !important;
+}
